@@ -1,0 +1,7 @@
+# Course data must not be in the repo
+*.csv
+
+.venv/
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/
